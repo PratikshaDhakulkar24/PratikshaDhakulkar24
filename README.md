@@ -1,41 +1,31 @@
-💫 About Me:
-Hi, I’m Pratiksha Dhakulkar, a Java Developer trainee .
-I’m passionate about building practical, database-driven web applications and continuously improving my problem-solving skills.
+# 👋 About Me
 
-🔭 Currently working on
+Hi, I'm Pratiksha Dhakulkar, a Java Full-Stack Developer and Computer Engineering graduate.
+Currently pursuing a Post Graduation Program in Data Analytics & Data Science with Generative AI.
+I enjoy building practical web applications, working with databases, and analyzing data.
 
-Java-based web applications using JSP, Servlets, JDBC, and MySQL
-
-Academic and mini projects focused on real-world use cases
+🔨 Currently working on
+Java-based web applications using Java, JSP, Servlets, JDBC, and MySQL
+Data Analytics projects using Excel, Power Query, SQL, and Python
+Building dashboards and exploring real-world datasets
 
 🌱 Currently learning
-
-Advanced Java concepts
-
-Web application development best practices
-
-Improving skills in SQL, backend logic, and clean code
+Data Analytics, Data Science, Python, SQL, Machine Learning, and Generative AI
+Advanced Java and Full-Stack Web Development
+Data visualization, data cleaning, and predictive analysis
 
 🤝 Looking to collaborate on
-
-Java devloper projects
-
-Beginner-friendly open-source projects
-
-Web applications involving Java, JSP, Servlets, or databases
+Java Full-Stack projects
+Data Analytics, Data Science, and Gen AI projects
+Beginner-friendly open-source and real-world projects
 
 🆘 Looking for help with
+Improving Java backend development and application architecture
+Data Science, Machine Learning, and Generative AI concepts
+Building industry-level projects and applying analytics to real-world problems
 
-Optimizing Java code
+💡 Interested in
+Java Full-Stack Development | Data Analytics | Data Science | Generative AI
 
-Understanding real-world project architecture
-
-Learning industry-level development practices
-
-💡 I’m eager to learn, open to feedback, and always excited to work on meaningful projects that help me grow as a developer.
-
-🌐 Socials:
-Bluesky Behance LinkedIn [Mastodon](https://mastodon.social/@Pratiksha Dhakulkar) email
-
-💻 Tech Stack:
-C C++ CSS3 HTML5 Java JavaScript Python Bootstrap Express.js NestJS Next JS OpenCV Vite Apache Maven Apache Tomcat MongoDB MySQL Canva Figma GitHub Actions Git GitHub Meta Portfolio CSS3 React MySQL
+📱 Socials
+LinkedIn | GitHub | Behance
